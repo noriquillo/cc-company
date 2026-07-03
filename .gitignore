@@ -1,5 +1,10 @@
 .claude/
-.company/
+.company/*
+!.company/secretary/
+.company/secretary/*
+!.company/secretary/todos/
+.company/secretary/todos/*
+!.company/secretary/todos/*.md
 node_modules/
 docs/.vitepress/cache/
 docs/.vitepress/dist/
